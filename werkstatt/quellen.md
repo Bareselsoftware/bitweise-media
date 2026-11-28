@@ -68,3 +68,8 @@ Alle Fotos/Videos von Pixabay (Pixabay Content License), echte Aufnahmen, Upload
 - video #8255 (2017) von Coverr-Free-Footage: https://pixabay.com/videos/id-8255/
 - photo #3358312 (2018) von SuKaduna: https://pixabay.com/photos/led-pixel-display-digital-3358312/
 - video #736 (2015) von elchao: https://pixabay.com/videos/id-736/
+## Tag 19 – Rate mal: Was frisst am meisten Datenvolumen?
+- video #79154 (2021) von Kathanhero: https://pixabay.com/videos/id-79154/
+- video #84583 (2021) von Engin_Akyurt: https://pixabay.com/videos/id-84583/
+- video #3180 (2016) von Coverr-Free-Footage: https://pixabay.com/videos/id-3180/
+- video #3176 (2016) von Coverr-Free-Footage: https://pixabay.com/videos/id-3176/
