@@ -25,7 +25,7 @@ Darf vom Daily/Wochenrecap umsortiert werden, wenn Daten es begründen.
 | 17 | Fr 27.11. | Ist eine gelöschte Datei wirklich weg? (umgesetzt als „Gelöscht ist gelöscht. Oder?“ mit Ja/Nein-Countdown; Frage: „Schon mal was aus Versehen gelöscht?“) | Mythos-Check | erstellt (manueller Upload möglich) |
 | 18 | Sa 28.11. | Warum Fotos vom Bildschirm Streifen haben (Moiré) (umgesetzt als Rate mal A/B/C mit Countdown; Frage: „Team Screenshot oder Team Foto?“) | Kurios | erstellt (manueller Upload möglich) |
 | 19 | So 29.11. | Rate mal: Was frisst am meisten Datenvolumen? (umgesetzt als A/B/C Video/Musik/Chatten mit Countdown, Insta als Nachsatz; Frage: „Wie viel GB hast du im Monat?“) | Rate mal | erstellt (manueller Upload möglich) |
-| 20 | Mo 30.11. | KI-Logbuch #3 | KI-Logbuch | offen |
+| 20 | Mo 30.11. | KI-Logbuch #3 (umgesetzt als „Mein Ziel: 300 Follower“ – Rate mal 130/50/13 mit Countdown → 13; Frage: „Schaffe ich noch 100 Follower? Ja oder nein“) | KI-Logbuch | erstellt (manueller Upload möglich) |
 | 21 | Di 01.12. | Machen Updates dein Handy langsam? | Mythos-Check | offen |
 | 22 | Mi 02.12. | Warum Bluetooth-Kopfhörer beim Zocken verzögern | Kurios | offen |
 | 23 | Do 03.12. | Woher Google Maps weiß, dass Stau ist | Kurios | offen |
