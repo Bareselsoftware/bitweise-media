@@ -78,3 +78,8 @@ Alle Fotos/Videos von Pixabay (Pixabay Content License), echte Aufnahmen, Upload
 - video #3180 (2016) von Coverr-Free-Footage: https://pixabay.com/videos/id-3180/
 - video #3176 (2016) von Coverr-Free-Footage: https://pixabay.com/videos/id-3176/
 - video #736 (2015) von elchao: https://pixabay.com/videos/id-736/
+## Tag 21 – Mythos-Check: Machen Updates dein Handy langsam?
+- video #42408 (2020) von SamuelFJohanns: https://pixabay.com/videos/id-42408/
+- video #3172 (2016) von Coverr-Free-Footage: https://pixabay.com/videos/id-3172/
+- video #9490 (2017) von chayka1270: https://pixabay.com/videos/id-9490/
+- video #38084 (2020) von mephala1980: https://pixabay.com/videos/id-38084/
