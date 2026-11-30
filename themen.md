@@ -26,7 +26,7 @@ Darf vom Daily/Wochenrecap umsortiert werden, wenn Daten es begründen.
 | 18 | Sa 28.11. | Warum Fotos vom Bildschirm Streifen haben (Moiré) (umgesetzt als Rate mal A/B/C mit Countdown; Frage: „Team Screenshot oder Team Foto?“) | Kurios | erstellt (manueller Upload möglich) |
 | 19 | So 29.11. | Rate mal: Was frisst am meisten Datenvolumen? (umgesetzt als A/B/C Video/Musik/Chatten mit Countdown, Insta als Nachsatz; Frage: „Wie viel GB hast du im Monat?“) | Rate mal | erstellt (manueller Upload möglich) |
 | 20 | Mo 30.11. | KI-Logbuch #3 (umgesetzt als „Mein Ziel: 300 Follower“ – Rate mal 130/50/13 mit Countdown → 13; Frage: „Schaffe ich noch 100 Follower? Ja oder nein“) | KI-Logbuch | erstellt (manueller Upload möglich) |
-| 21 | Di 01.12. | Machen Updates dein Handy langsam? | Mythos-Check | offen |
+| 21 | Di 01.12. | Machen Updates dein Handy langsam? (umgesetzt als „Update gemacht. Jetzt ist alles lahm?“ – A/B/C Ja/Nein/Kommt drauf an mit Countdown; Frage: „Team Sofort oder Team Später?“) | Mythos-Check | erstellt (geplant 18:00) |
 | 22 | Mi 02.12. | Warum Bluetooth-Kopfhörer beim Zocken verzögern | Kurios | offen |
 | 23 | Do 03.12. | Woher Google Maps weiß, dass Stau ist | Kurios | offen |
 | 24 | Fr 04.12. | Warum dein Touchscreen mit Handschuhen nicht geht | Kurios | offen |
@@ -40,7 +40,7 @@ Darf vom Daily/Wochenrecap umsortiert werden, wenn Daten es begründen.
 ## Nachholer 10:00 (Recap 30.11., Experiment 10:00 vs. 18:00, nur TikTok über Metricool)
 | Datum | Video | Datei | Status |
 |---|---|---|---|
-| Di 01.12. 10:00 | Tag 15 – VPN: Bist du jetzt unsichtbar? | media/11d6125b-tag15.mp4 | offen |
+| Di 01.12. 10:00 | Tag 15 – VPN: Bist du jetzt unsichtbar? | media/11d6125b-tag15.mp4 | geplant (30.11., Metricool 448279351) |
 | Mi 02.12. 10:00 | Tag 16 – Woher weiß TikTok, was dir gefällt? | media/ac30c95c-tag16.mp4 | offen |
 | Do 03.12. 10:00 | Tag 17 – Gelöscht ist gelöscht. Oder? | media/dcbb560c-tag17.mp4 | offen |
 | Fr 04.12. 10:00 | Tag 18 – Foto vom Bildschirm: Streifen (Moiré) | media/8495340b-tag18.mp4 | offen |
