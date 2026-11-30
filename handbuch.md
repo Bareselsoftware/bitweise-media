@@ -53,6 +53,7 @@ Dieses Handbuch ist das Gedächtnis des Experiments. Jeder geplante Lauf liest e
 3. **Daten:** Kennzahlen aller Posts der letzten 72 h (Views, Reichweite, Ø Watchtime, Skip-Rate IG, Likes, Kommentare, Saves, Shares) und Follower-Stand je Plattform. Mit dem Durchschnitt aller bisherigen Posts vergleichen. Zahlen im Logbuch nachtragen.
 4. **Produktion:**
    - Immer den Post für **morgen** bauen. Falls für morgen schon einer existiert, nichts doppelt anlegen.
+   - **Di 01.–Sa 05.12. zusätzlich:** das 10-Uhr-Nachholvideo für morgen laut `themen.md` („Nachholer 10:00“) anlegen – Recap 30.11., Experiment 10:00 vs. 18:00.
    - Freigabe-Phase (bis 24.11.): als Entwurf anlegen (`draft: true`, `autoPublish: true`).
    - Ab 25.11.: direkt geplant anlegen (`draft: false`, `autoPublish: true`).
    - Thema: nächstes offenes aus `themen.md`, außer die Daten sprechen klar für eine Anpassung (dann im Bericht begründen). Montags-Posts = KI-Logbuch. Themen müssen Format v2 erfüllen – bei alten Ideen Hook und Schluss entsprechend umbauen.
@@ -87,7 +88,15 @@ Dieses Handbuch ist das Gedächtnis des Experiments. Jeder geplante Lauf liest e
 - Kette bricht (Push, URL, Metricool-Fehler): einmal sauber wiederholen, sonst nicht improvisieren – im Bericht mit ⚠️ melden und genau sagen, was fehlt.
 - Unsicher, ob ein Inhalt gegen Regeln oder Fakten verstößt: Post nicht anlegen, im Bericht nachfragen.
 
-## Laufendes Experiment: Mitmach-Einstieg (ab Tag 14, Di 24.11.; Wochenrecap 23.11.)
+## Laufendes Experiment: 10:00 vs. 18:00 (Di 01.12. – Sa 05.12.; Wochenrecap 30.11.)
+Befund: Der Metricool-Zeitindex TikTok (Abfrage 30.11. für 30.11.–06.12.) zeigt 10 Uhr fast gleichauf mit 18 Uhr – Mo 1.089 vs. 1.096, Di 1.136 vs. 1.119, Mi 1.432 vs. 1.386, Do 1.471 vs. 1.378, Fr 1.379 vs. 1.222, Sa 852 vs. 709, So 816 vs. 677. Eigene Daten zu 10 Uhr gibt es noch nicht.
+Aufbau: An Di 01.–Sa 05.12. läuft je ein fertiges Video aus Tag 15–19 um **10:00** (s. Änderungsprotokoll 30.11., Punkt 1) und das neue Tagesvideo wie gewohnt um **18:00**.
+Auswertung im Wochenrecap 07.12.: Views und Ø Wiedergabe nach 24 h, 10-Uhr-Videos vs. 18-Uhr-Videos derselben Tage. Erfolg = 10-Uhr-Videos im Median ≥ 18-Uhr-Videos. Störfaktor: verschiedene Themen, n = 5 je Gruppe → nur Hinweis, kein Beweis.
+
+### Abgeschlossen: Experiment Mitmach-Einstieg (ab Tag 14)
+Ergebnis (Metricool, Stand 30.11.): Nur Tag 14 messbar – Ø Wiedergabe 3 s bei 32 s, 240 Views, 0 Likes. Ziel ≥ 9 s bei 2 von 3 Videos **nicht erreicht** (0/1). Tag 15–20 wurden nicht über Metricool veröffentlicht und tauchen dort nicht auf → nicht auswertbar. Mitmach-Einstieg bleibt vorerst Standard (n = 1, kein Beweis für Schaden; Tag 8 + 11 mit Mitmach-Moment halten weiter die besten Werte 9–10 s).
+
+### Abgeschlossen: Mitmach-Einstieg – Vorgaben (ab Tag 14, Di 24.11.; Wochenrecap 23.11.)
 Befund bis Tag 11: Die zwei Videos mit Mitmach-Moment (Tag 8 Passwort-Countdown, Tag 11 „Gehört der Mast zur Ampel?“) halten 10 s Ø Wiedergabe, alle anderen 3–6 s (n = 2 → nur Hinweis, kein Beweis).
 Gilt für jedes Video ab Tag 14:
 1. **In Sekunde 0–5 eine Rate- oder Entscheidungsfrage** mit 2–3 sichtbaren Antwortoptionen (z. B. „Echter Rabatt oder Trick?“), danach **3-s-Countdown** (wie Tag 8), erst dann die Auflösung. Auch Mythos-Checks so umbauen („Ja oder nein? 3 – 2 – 1“).
@@ -98,6 +107,11 @@ Auswertung im Wochenrecap 30.11.: Ø Wiedergabe und Komplett-Quote der Mitmach-V
 Ergebnis (Daten Tag 9–11; Tag 12 lieferte Metricool noch nicht): Ø Wiedergabe 5,7 s vs. 6,3 s bei Tag 6–8, Views Ø 327 vs. 260 (+26 %, n = 3). Ziel ≥ 9 s **nicht erreicht**. Einstellungen bleiben als Standard (kein Schaden erkennbar), nächster Hebel = Mitmach-Einstieg (s. o.).
 
 ## Änderungsprotokoll
+- 30.11.2026 – **Wochenrecap 3** (Daten Metricool bis 27.11.; in den letzten 7 Tagen nur Tag 13 + 14 messbar, Tag 15–20 nicht veröffentlicht/erfasst; kleine Zahlen → geringe Aussagekraft):
+  1. **Dezember-Budget voll nutzen: Tag 15–19 nachholen, je 10:00 an Di 01.–Sa 05.12. (nur TikTok, über Metricool).** Daten: Budget Dezember 20 Slots, Tag 21–30 brauchen 10 → 10 frei; die Videos Tag 15–19 sind fertig (QA OK) und zeitlos (VPN, For You, Gelöscht, Moiré, Datenvolumen); seit 25.11. kein neues Video in Metricool, Account-Aufrufe 26.11. nur 40. Reihenfolge: 01.12. Tag 15 (`media/11d6125b-tag15.mp4`), 02.12. Tag 16 (`ac30c95c`), 03.12. Tag 17 (`dcbb560c`), 04.12. Tag 18 (`8495340b`), 05.12. Tag 19 (`82ddd279`). Der Daily legt jeweils am Vorabend zusätzlich zum 18-Uhr-Post das 10-Uhr-Video für morgen an (gleiche Post-Einstellungen, Caption nach Format v3, `isAigc: true`). **Vorher prüfen:** Ist das Video schon auf TikTok (Metricool-Videoliste, Thema/Beschreibung)? Dann nicht doppelt posten, im Bericht melden. Budget danach 15/20, 5 Reserve. Tag 20 (KI-Logbuch #3, Stand 27.11.) wird **nicht** nachgeholt – veraltet. Tilman kann per „veto“ stoppen.
+  2. **Tag 27 (Mo 07.12.): statt KI-Logbuch #4 ein Phishing-Thema („24 Stunden, sonst gesperrt?“).** Daten: KI-Logbuch Tag 6 = 231 Views / Ø 5 s, Tag 13 = 263 / Ø 3 s (beide unter Ø 541); das Phishing-Video Tag 10 hat 632 Views und 7 der insgesamt 10 Shares aller Videos. Aktuell: Phishing-Radar der Verbraucherzentrale 23.–27.11. – Commerzbank, PayPal, Advanzia, Consorsbank (Frist 03.12.), DKB, fast alle mit Frist-Druck. Zahlen + Fazit des Experiments kommen gebündelt ins Finale (Tag 30).
+  - **Experiment Woche 4:** 10:00 vs. 18:00 (s. „Laufendes Experiment“). Mitmach-Experiment abgeschlossen (0/1 messbar).
+  - Posting-Zeit 18:00 für die Tagesvideos bleibt.
 - 23.11.2026 – **Wochenrecap 2** (Daten Tag 6–11 vs. Tag 1–5, nur TikTok; kleine Zahlen → geringe Aussagekraft):
   1. **Tag 14 ↔ Tag 16 getauscht: Black Friday kommt am Di 24.11.** Daten: Tag 14 ist der letzte freie Metricool-Slot im November (19/20 belegt); Black Friday ist Fr 27.11. (Verbraucherzentrale SH, 19.11.); das einzige Video mit mehreren Shares war das aktuelle Warn-Thema Tag 10 (3 Shares). Inhalt nach Verbraucherzentrale SH/Netzwelt: Rabatt oft gegen UVP gerechnet → Preisverlauf/Preisvergleich prüfen; Countdown-Druck ignorieren; Fakeshop-Finder; nicht per Vorkasse zahlen. TikTok-Algorithmus-Thema rückt auf Tag 16.
   2. **Budget-Plan für 25.–30.11.:** Ohne Metricool-Bezahlplan bis Di 24.11. 19:42 werden Tag 15–20 **nicht** angelegt (Pause, im Daily mit ⚠️ melden). Ab Di 01.12. (Tag 21) wieder täglich nur TikTok – 20 Slots reichen für Tag 21–30. Kommt der Bezahlplan, läuft alles normal weiter (dann auch wieder IG + TikTok).
