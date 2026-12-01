@@ -83,3 +83,8 @@ Alle Fotos/Videos von Pixabay (Pixabay Content License), echte Aufnahmen, Upload
 - video #3172 (2016) von Coverr-Free-Footage: https://pixabay.com/videos/id-3172/
 - video #9490 (2017) von chayka1270: https://pixabay.com/videos/id-9490/
 - video #38084 (2020) von mephala1980: https://pixabay.com/videos/id-38084/
+## Tag 22 – Rate mal: Warum kommt der Ton beim Zocken zu spät?
+- video #26619 (2019) von ninosouza: https://pixabay.com/videos/id-26619/
+- video #69856 (2021) von byymac: https://pixabay.com/videos/id-69856/
+- video #64597 (2021) von Josh_Malic: https://pixabay.com/videos/id-64597/
+- video #2289 (2016) von Coverr-Free-Footage: https://pixabay.com/videos/id-2289/
