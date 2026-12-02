@@ -27,8 +27,8 @@ Darf vom Daily/Wochenrecap umsortiert werden, wenn Daten es begründen.
 | 19 | So 29.11. | Rate mal: Was frisst am meisten Datenvolumen? (umgesetzt als A/B/C Video/Musik/Chatten mit Countdown, Insta als Nachsatz; Frage: „Wie viel GB hast du im Monat?“) | Rate mal | erstellt (manueller Upload möglich) |
 | 20 | Mo 30.11. | KI-Logbuch #3 (umgesetzt als „Mein Ziel: 300 Follower“ – Rate mal 130/50/13 mit Countdown → 13; Frage: „Schaffe ich noch 100 Follower? Ja oder nein“) | KI-Logbuch | erstellt (manueller Upload möglich) |
 | 21 | Di 01.12. | Machen Updates dein Handy langsam? (umgesetzt als „Update gemacht. Jetzt ist alles lahm?“ – A/B/C Ja/Nein/Kommt drauf an mit Countdown; Frage: „Team Sofort oder Team Später?“) | Mythos-Check | veröffentlicht |
-| 22 | Mi 02.12. | Warum Bluetooth-Kopfhörer beim Zocken verzögern (umgesetzt als Rate mal „Du drückst ab. Und der Knall kommt zu spät?“ – Handy/Kopfhörer/Spiel mit Countdown; Frage: „Team Kabel oder Team Bluetooth?“) | Kurios | erstellt (geplant 18:00) |
-| 23 | Do 03.12. | Woher Google Maps weiß, dass Stau ist | Kurios | offen |
+| 22 | Mi 02.12. | Warum Bluetooth-Kopfhörer beim Zocken verzögern (umgesetzt als Rate mal „Du drückst ab. Und der Knall kommt zu spät?“ – Handy/Kopfhörer/Spiel mit Countdown; Frage: „Team Kabel oder Team Bluetooth?“) | Kurios | veröffentlicht |
+| 23 | Do 03.12. | Woher Google Maps weiß, dass Stau ist (umgesetzt als Rate mal „Woher weiß Google das?“ – Kameras/Polizei/Handys mit Countdown → Handys; Bollerwagen-Hack Berlin 2020; Frage: „Team Navi oder Team Bauchgefühl?“) | Kurios | erstellt (geplant 18:00) |
 | 24 | Fr 04.12. | Warum dein Touchscreen mit Handschuhen nicht geht | Kurios | offen |
 | 25 | Sa 05.12. | Was Cookies wirklich speichern („Alle akzeptieren“ – ja oder nein?) | Mythos-Check | offen |
 | 26 | So 06.12. | 2-Faktor-Anmeldung: der eine Schalter, der dein Konto rettet („Speicher dir das“) | Alltags-Trick | offen |
@@ -41,8 +41,8 @@ Darf vom Daily/Wochenrecap umsortiert werden, wenn Daten es begründen.
 | Datum | Video | Datei | Status |
 |---|---|---|---|
 | Di 01.12. 10:00 | Tag 15 – VPN: Bist du jetzt unsichtbar? | media/11d6125b-tag15.mp4 | veröffentlicht (01.12. 10:00) |
-| Mi 02.12. 10:00 | Tag 16 – Woher weiß TikTok, was dir gefällt? | media/ac30c95c-tag16.mp4 | geplant (01.12., Metricool 449898387) |
-| Do 03.12. 10:00 | Tag 17 – Gelöscht ist gelöscht. Oder? | media/dcbb560c-tag17.mp4 | offen |
+| Mi 02.12. 10:00 | Tag 16 – Woher weiß TikTok, was dir gefällt? | media/ac30c95c-tag16.mp4 | veröffentlicht (02.12. 10:00) |
+| Do 03.12. 10:00 | Tag 17 – Gelöscht ist gelöscht. Oder? | media/dcbb560c-tag17.mp4 | geplant (02.12., Metricool 451473290) |
 | Fr 04.12. 10:00 | Tag 18 – Foto vom Bildschirm: Streifen (Moiré) | media/8495340b-tag18.mp4 | offen |
 | Sa 05.12. 10:00 | Tag 19 – Was frisst am meisten Datenvolumen? | media/82ddd279-tag19.mp4 | offen |
 Vor dem Anlegen prüfen, ob das Video schon auf TikTok ist (dann überspringen). Tag 20 (KI-Logbuch #3) wird nicht nachgeholt.
