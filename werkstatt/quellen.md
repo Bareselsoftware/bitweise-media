@@ -88,3 +88,8 @@ Alle Fotos/Videos von Pixabay (Pixabay Content License), echte Aufnahmen, Upload
 - video #69856 (2021) von byymac: https://pixabay.com/videos/id-69856/
 - video #64597 (2021) von Josh_Malic: https://pixabay.com/videos/id-64597/
 - video #2289 (2016) von Coverr-Free-Footage: https://pixabay.com/videos/id-2289/
+## Tag 23 – Rate mal: Woher weiß Google Maps, dass Stau ist?
+- video #10881 (2017) von Life-Of-Vids: https://pixabay.com/videos/id-10881/
+- video #38084 (2020) von mephala1980: https://pixabay.com/videos/id-38084/
+- video #63973 (2021) von Matthias_Groeneveld: https://pixabay.com/videos/id-63973/
+- video #87884 (2021) von MagicTV: https://pixabay.com/videos/id-87884/
