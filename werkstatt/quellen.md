@@ -93,3 +93,8 @@ Alle Fotos/Videos von Pixabay (Pixabay Content License), echte Aufnahmen, Upload
 - video #38084 (2020) von mephala1980: https://pixabay.com/videos/id-38084/
 - video #63973 (2021) von Matthias_Groeneveld: https://pixabay.com/videos/id-63973/
 - video #87884 (2021) von MagicTV: https://pixabay.com/videos/id-87884/
+## Tag 24 – Rate mal: Warum geht der Touchscreen mit Handschuhen nicht?
+- video #6594 (2016) von mrganso: https://pixabay.com/videos/id-6594/
+- video #47743 (2020) von crew_jak: https://pixabay.com/videos/id-47743/
+- video #63967 (2021) von Matthias_Groeneveld: https://pixabay.com/videos/id-63967/
+- video #63974 (2021) von Matthias_Groeneveld: https://pixabay.com/videos/id-63974/

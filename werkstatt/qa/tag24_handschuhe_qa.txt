@@ -1,0 +1,3 @@
+QA OK
+· Untertitel-Sync: 82/86 Wörter geprüft, Abweichung Median 17 ms, 90 % ≤ 56 ms
+· Länge Bild 32.17s / Ton 32.20s
