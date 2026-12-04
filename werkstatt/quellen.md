@@ -98,3 +98,8 @@ Alle Fotos/Videos von Pixabay (Pixabay Content License), echte Aufnahmen, Upload
 - video #47743 (2020) von crew_jak: https://pixabay.com/videos/id-47743/
 - video #63967 (2021) von Matthias_Groeneveld: https://pixabay.com/videos/id-63967/
 - video #63974 (2021) von Matthias_Groeneveld: https://pixabay.com/videos/id-63974/
+## Tag 25 – Mythos-Check: Was erlaubst du mit „Alle akzeptieren“?
+- video #4941 (2016) von motion5: https://pixabay.com/videos/id-4941/
+- video #103 (2015) von Coverr-Free-Footage: https://pixabay.com/videos/id-103/
+- video #10822 (2017) von Coverr-Free-Footage: https://pixabay.com/videos/id-10822/
+- video #2988 (2016) von starroom: https://pixabay.com/videos/id-2988/
