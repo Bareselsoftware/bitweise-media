@@ -1,0 +1,4 @@
+QA OK
+! Satz evtl. undeutlich: 'Die Zwei-Faktor-Anmeldung.' → gehört 'Die Zwei -Faktor -Anmeldung.'
+· Untertitel-Sync: 81/90 Wörter geprüft, Abweichung Median 12 ms, 90 % ≤ 41 ms
+· Länge Bild 33.67s / Ton 33.75s

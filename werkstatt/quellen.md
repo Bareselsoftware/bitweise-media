@@ -103,3 +103,8 @@ Alle Fotos/Videos von Pixabay (Pixabay Content License), echte Aufnahmen, Upload
 - video #103 (2015) von Coverr-Free-Footage: https://pixabay.com/videos/id-103/
 - video #10822 (2017) von Coverr-Free-Footage: https://pixabay.com/videos/id-10822/
 - video #2988 (2016) von starroom: https://pixabay.com/videos/id-2988/
+## Tag 26 – Rate mal: Passwort geklaut – was schützt dich? (2-Faktor-Anmeldung)
+- video #3174 (2016) von Coverr-Free-Footage: https://pixabay.com/videos/id-3174/
+- video #9490 (2017) von chayka1270: https://pixabay.com/videos/id-9490/
+- video #3176 (2016) von Coverr-Free-Footage: https://pixabay.com/videos/id-3176/
+- video #197 (2015) von Life-Of-Vids: https://pixabay.com/videos/id-197/
