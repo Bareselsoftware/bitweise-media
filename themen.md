@@ -30,8 +30,8 @@ Darf vom Daily/Wochenrecap umsortiert werden, wenn Daten es begründen.
 | 22 | Mi 02.12. | Warum Bluetooth-Kopfhörer beim Zocken verzögern (umgesetzt als Rate mal „Du drückst ab. Und der Knall kommt zu spät?“ – Handy/Kopfhörer/Spiel mit Countdown; Frage: „Team Kabel oder Team Bluetooth?“) | Kurios | veröffentlicht |
 | 23 | Do 03.12. | Woher Google Maps weiß, dass Stau ist (umgesetzt als Rate mal „Woher weiß Google das?“ – Kameras/Polizei/Handys mit Countdown → Handys; Bollerwagen-Hack Berlin 2020; Frage: „Team Navi oder Team Bauchgefühl?“) | Kurios | veröffentlicht |
 | 24 | Fr 04.12. | Warum dein Touchscreen mit Handschuhen nicht geht (umgesetzt als Rate mal „Handschuhe an. Und das Handy reagiert nicht?“ – zu dick/zu kalt/leitet nicht mit Countdown → leitet nicht; Wurst-Kurios; Frage: „Team Handschuh oder Team kalte Finger?“) | Kurios | veröffentlicht |
-| 25 | Sa 05.12. | Was Cookies wirklich speichern (umgesetzt als „Alle akzeptieren?“ – Handy langsamer/Werbung folgt dir/gar nichts mit Countdown → Werbung folgt dir; Tipp Ablehnen; Frage: „Team Alle akzeptieren oder Team Ablehnen?“) | Mythos-Check | erstellt (geplant 18:00) |
-| 26 | So 06.12. | 2-Faktor-Anmeldung: der eine Schalter, der dein Konto rettet („Speicher dir das“) | Alltags-Trick | offen |
+| 25 | Sa 05.12. | Was Cookies wirklich speichern (umgesetzt als „Alle akzeptieren?“ – Handy langsamer/Werbung folgt dir/gar nichts mit Countdown → Werbung folgt dir; Tipp Ablehnen; Frage: „Team Alle akzeptieren oder Team Ablehnen?“) | Mythos-Check | veröffentlicht |
+| 26 | So 06.12. | 2-Faktor-Anmeldung: der eine Schalter, der dein Konto rettet („Speicher dir das“; umgesetzt als Rate mal „Dein Passwort ist geklaut. Und trotzdem kommt keiner rein?“ – langes Passwort/zweiter Schlüssel/Virenscanner mit Countdown → B; Frage: „Ist es bei dir schon an? Ja oder nein?“) | Alltags-Trick | erstellt (geplant 18:00) |
 | 27 | Mo 07.12. | „24 Stunden, sonst gesperrt?“ – Rate mal: echte oder falsche Bank-Mail? (Recap 30.11.: ersetzt KI-Logbuch #4; Frist-Druck als Kennzeichen; Beispiele laut Phishing-Radar Verbraucherzentrale 23.–27.11.: Commerzbank, PayPal, Advanzia, Consorsbank, DKB – vor Produktion aktuelle Warnungen prüfen; „Schick das deinen Eltern“; Logbuch-Zahlen ins Finale Tag 30) | Alltags-Trick | offen |
 | 28 | Di 08.12. | USB-C ist nicht gleich USB-C (Frage: „Wie viele Kabel hast du in der Schublade?“) | Kurios | offen |
 | 29 | Mi 09.12. | Kann eine KI lügen? (die KI über sich selbst; Frage: „Würdest du mir glauben?“) | Meta | offen |
@@ -44,7 +44,7 @@ Darf vom Daily/Wochenrecap umsortiert werden, wenn Daten es begründen.
 | Mi 02.12. 10:00 | Tag 16 – Woher weiß TikTok, was dir gefällt? | media/ac30c95c-tag16.mp4 | veröffentlicht (02.12. 10:00) |
 | Do 03.12. 10:00 | Tag 17 – Gelöscht ist gelöscht. Oder? | media/dcbb560c-tag17.mp4 | veröffentlicht (03.12. 10:00) |
 | Fr 04.12. 10:00 | Tag 18 – Foto vom Bildschirm: Streifen (Moiré) | media/8495340b-tag18.mp4 | veröffentlicht (04.12. 10:00) |
-| Sa 05.12. 10:00 | Tag 19 – Was frisst am meisten Datenvolumen? | media/82ddd279-tag19.mp4 | geplant (04.12., Metricool 454583056) |
+| Sa 05.12. 10:00 | Tag 19 – Was frisst am meisten Datenvolumen? | media/82ddd279-tag19.mp4 | veröffentlicht (05.12. 10:00) |
 Vor dem Anlegen prüfen, ob das Video schon auf TikTok ist (dann überspringen). Tag 20 (KI-Logbuch #3) wird nicht nachgeholt.
 
 ## Reserve (Recap 23.11.)
