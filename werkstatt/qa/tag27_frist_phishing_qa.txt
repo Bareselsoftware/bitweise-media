@@ -1,0 +1,4 @@
+QA OK
+! Satz evtl. undeutlich: 'Vierundzwanzig Stunden.' → gehört '24 Stunden.'
+· Untertitel-Sync: 69/75 Wörter geprüft, Abweichung Median 13 ms, 90 % ≤ 52 ms
+· Länge Bild 28.13s / Ton 28.12s

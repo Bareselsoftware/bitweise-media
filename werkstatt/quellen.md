@@ -108,3 +108,8 @@ Alle Fotos/Videos von Pixabay (Pixabay Content License), echte Aufnahmen, Upload
 - video #9490 (2017) von chayka1270: https://pixabay.com/videos/id-9490/
 - video #3176 (2016) von Coverr-Free-Footage: https://pixabay.com/videos/id-3176/
 - video #197 (2015) von Life-Of-Vids: https://pixabay.com/videos/id-197/
+## Tag 27 – Rate mal: 24 Stunden, sonst gesperrt? (Phishing mit Frist-Druck)
+- video #26452 (2019) von MattHrusc: https://pixabay.com/videos/id-26452/
+- video #79336 (2021) von AlexKopeykin: https://pixabay.com/videos/id-79336/
+- video #86866 (2021) von atiqurrahman0047: https://pixabay.com/videos/id-86866/
+- video #3172 (2016) von Coverr-Free-Footage: https://pixabay.com/videos/id-3172/
