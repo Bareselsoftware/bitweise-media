@@ -113,3 +113,8 @@ Alle Fotos/Videos von Pixabay (Pixabay Content License), echte Aufnahmen, Upload
 - video #79336 (2021) von AlexKopeykin: https://pixabay.com/videos/id-79336/
 - video #86866 (2021) von atiqurrahman0047: https://pixabay.com/videos/id-86866/
 - video #3172 (2016) von Coverr-Free-Footage: https://pixabay.com/videos/id-3172/
+## Tag 28 – Rate mal: USB-C ist nicht gleich USB-C
+- video #44082 (2020) von aghyadnajjar: https://pixabay.com/videos/id-44082/
+- video #33094 (2020) von computergottyt: https://pixabay.com/videos/id-33094/
+- video #44083 (2020) von aghyadnajjar: https://pixabay.com/videos/id-44083/
+- video #736 (2015) von elchao: https://pixabay.com/videos/id-736/

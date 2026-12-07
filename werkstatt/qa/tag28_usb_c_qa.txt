@@ -1,0 +1,4 @@
+QA OK
+! Satz evtl. undeutlich: 'Zwei USB-C-Kabel.' → gehört 'Zwei USB -C -Kabel.'
+· Untertitel-Sync: 80/88 Wörter geprüft, Abweichung Median 14 ms, 90 % ≤ 63 ms
+· Länge Bild 34.03s / Ton 34.02s
