@@ -118,3 +118,8 @@ Alle Fotos/Videos von Pixabay (Pixabay Content License), echte Aufnahmen, Upload
 - video #33094 (2020) von computergottyt: https://pixabay.com/videos/id-33094/
 - video #44083 (2020) von aghyadnajjar: https://pixabay.com/videos/id-44083/
 - video #736 (2015) von elchao: https://pixabay.com/videos/id-736/
+## Tag 29 – Kann eine KI lügen?
+- video #4733 (2016) von Coverr-Free-Footage: https://pixabay.com/videos/id-4733/
+- video #1021 (2015) von Coverr-Free-Footage: https://pixabay.com/videos/id-1021/
+- video #72883 (2021) von Sapphoto: https://pixabay.com/videos/id-72883/
+- video #3176 (2016) von Coverr-Free-Footage: https://pixabay.com/videos/id-3176/
