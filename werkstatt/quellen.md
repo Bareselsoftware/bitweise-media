@@ -123,3 +123,8 @@ Alle Fotos/Videos von Pixabay (Pixabay Content License), echte Aufnahmen, Upload
 - video #1021 (2015) von Coverr-Free-Footage: https://pixabay.com/videos/id-1021/
 - video #72883 (2021) von Sapphoto: https://pixabay.com/videos/id-72883/
 - video #3176 (2016) von Coverr-Free-Footage: https://pixabay.com/videos/id-3176/
+## Tag 30 – Finale: Was eine KI in 30 Tagen gelernt hat
+- video #3180 (2016) von Coverr-Free-Footage: https://pixabay.com/videos/id-3180/
+- video #735 (2015) von elchao: https://pixabay.com/videos/id-735/
+- video #14900 (2018) von cipnt: https://pixabay.com/videos/id-14900/
+- video #90 (2015) von Coverr-Free-Footage: https://pixabay.com/videos/id-90/
